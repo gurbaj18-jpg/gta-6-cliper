@@ -1,0 +1,24 @@
+From 9eaf8aa7b756bfc6acfdd0e78037441cfe682ac3 Mon Sep 17 00:00:00 2001
+From: Claude <claude@example.com>
+Date: Wed, 9 Dec 2026 08:02:16 +0000
+Subject: [PATCH 3/3] Use Pillow >=11 so Python 3.14 installs without building
+ from source
+
+---
+ backend/requirements.txt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/backend/requirements.txt b/backend/requirements.txt
+index c5d96bd..866dd10 100644
+--- a/backend/requirements.txt
++++ b/backend/requirements.txt
+@@ -3,5 +3,5 @@ uvicorn==0.30.6
+ supabase==2.7.4
+ requests==2.32.3
+ boto3==1.35.0
+-pillow==10.4.0
++pillow>=11.0.0
+ python-dotenv==1.0.1
+-- 
+2.43.0
+
